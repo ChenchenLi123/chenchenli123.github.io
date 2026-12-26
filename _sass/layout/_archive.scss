@@ -3,8 +3,6 @@
    ========================================================================== */
 
 .archive {
-  margin-bottom: 2em;
-
   @include breakpoint($medium) {
     @include span(12 of 12);
   }
@@ -12,6 +10,7 @@
   @include breakpoint($large) {
     @include span(10 of 12 last);
     @include prefix(0.5 of 12);
+    @include suffix(1.25 of 12);
   }
 
   a {
@@ -24,6 +23,27 @@
         box-shadow: 0 0 10px rgba(#000, 0.25);
       }
     }
+  }
+}
+
+.author-note {
+  margin-top: 0;
+  font-size: 0.9em;
+}
+
+.selected-publications {
+  li {
+    padding-left: 0.25em;
+    margin-bottom: 1.35em;
+  }
+
+  li::marker {
+    font-weight: bold;
+  }
+
+  .doi {
+    font-size: 0.9em;
+    overflow-wrap: anywhere;
   }
 }
 

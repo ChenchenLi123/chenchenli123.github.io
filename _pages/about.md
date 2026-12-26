@@ -7,47 +7,40 @@ redirect_from:
   - /about.html
 ---
 
-Chenchen Li is a Postdoctoral Research Associate in the Min H. Kao Department of Electrical Engineering and Computer Science at the University of Tennessee, Knoxville. She earned her Ph.D. in Electrical Engineering from the University of Tennessee, Knoxville, advised by Prof. Fangxing (Fran) Li.
+I am a Postdoctoral Research Associate in the Min H. Kao Department of Electrical Engineering and Computer Science at the University of Tennessee, Knoxville (UTK). I received my Ph.D. in Electrical Engineering from UTK in 2026 under the supervision of Prof. Fangxing (Fran) Li.
 
-Research Interests
-======
+## Research Interests
 
-- Power system planning and operation
-- Electricity markets
-- HVDC integration
-- Data center–grid integration
-- Resilience
-- AI for power systems
+- Power System Planning, Operation, and Resilience
+- Electricity Markets and HVDC Integration
+- Data Center–Grid Integration
+- AI for Power Systems
 
-Work Experience
-======
-- **University of Tennessee, Knoxville** (August 2026 - now)<br>
-  Postdoctoral Research Associate
-- **National Laboratory of the Rockies** (June 2024 - August 2024)<br>
-  Research Intern
-- **University of Tennessee, Knoxville** (August 2022 - August 2026)<br>
-  Graduate Research Assistant
-- **University of Tennessee, Knoxville** (August 2022 - May 2024)<br>
-  Graduate Teaching Assistant
+## Academic and Research Appointments
 
-Teaching
-======
+- **Postdoctoral Research Associate** <span class="appointment-dates">August 2026 – Present</span><br>
+  University of Tennessee, Knoxville
+- **Research Intern** <span class="appointment-dates">June 2024 – August 2024</span><br>
+  National Laboratory of the Rockies (NLR, formerly NREL)
+- **Graduate Research Assistant** <span class="appointment-dates">August 2022 – August 2026</span><br>
+  University of Tennessee, Knoxville
+- **Graduate Teaching Assistant** <span class="appointment-dates">August 2022 – May 2024</span><br>
+  University of Tennessee, Knoxville
 
-- **Course Instructor** | University of Tennessee, Knoxville<br>
-  ECE 620, ECE 496
-- **Graduate Teaching Assistant** | University of Tennessee, Knoxville<br>
-  ECE 202, ECE 201, ECE 301
+## Teaching
 
-Education
-======
-- **University of Tennessee, Knoxville** (August 2022 - August 2026)<br>
-  PhD student
-- **North China Electric Power University** (September 2019 - June 2022)<br>
-  MS student
-- **North China Electric Power University** (September 2015 - June 2019)<br>
-  BS student
+At UTK, I taught ECE 620 and ECE 496 as a course instructor and served as a graduate teaching assistant for ECE 202, ECE 201, and ECE 301.
 
-Awards
-======
+## Education
+
+- **Ph.D. in Electrical Engineering**<br>
+  University of Tennessee, Knoxville, 2026
+- **M.S. in Electrical Engineering**<br>
+  North China Electric Power University, 2022
+- **B.S. in Electrical Engineering and its Automation**<br>
+  North China Electric Power University, 2019
+
+## Honors and Awards
+
 - **EECS Outstanding Graduate Research Assistant Award**, 2026
-- **Min Kao Fellowship**, 2025 - 2026
+- **Min Kao Fellowship**, 2025–2026
