@@ -12,7 +12,8 @@ I am a Postdoctoral Research Associate in the Min H. Kao Department of Electrica
 ## Research Interests
 
 - Power System Planning, Operation, and Resilience
-- Electricity Markets and HVDC Integration
+- Electricity Markets
+- HVDC Integration
 - Data Center–Grid Integration
 - AI for Power Systems
 
@@ -29,7 +30,8 @@ I am a Postdoctoral Research Associate in the Min H. Kao Department of Electrica
 
 ## Teaching
 
-At UTK, I taught ECE 620 and ECE 496 as a course instructor and served as a graduate teaching assistant for ECE 202, ECE 201, and ECE 301.
+- **Course Instructor:** ECE 620, ECE 496
+- **Graduate Teaching Assistant:** ECE 201, ECE 202, ECE 301
 
 ## Education
 
