@@ -5,35 +5,17 @@
 .page__footer {
   @include clearfix;
   background-color: var(--global-footer-bg-color);
-  color: var(--global-text-color-light);
-
-  float: left;
-  margin-left: 0;
-  margin-right: 0;
-  margin-top: 3em;
+  color: var(--global-text-color);
+  margin-top: auto;
   width: 100%;
-  clear: both;
-
-  /* keep footer in normal document flow so custom widgets do not overlap content */
-  height: auto;
-
-  /* keep the footer on the bottom of the page */
-  position: fixed;
-  bottom: 0;
-
-  -webkit-animation: intro 0.3s both;
-          animation: intro 0.3s both;
-  -webkit-animation-delay: 0.45s;
-          animation-delay: 0.45s;
   border-top: 1px solid var(--global-dark-border-color);
 
   footer {
     @include clearfix;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 1em;
     max-width: 100%;
-    padding: 0 1em 1em;
+    padding: 1rem;
 
     @include breakpoint($x-large) {
       max-width: $x-large;
@@ -42,10 +24,10 @@
 
   a {
     color: inherit;
-    text-decoration: none;
+    text-underline-offset: 0.15em;
 
     &:hover {
-      text-decoration: underline;
+      color: var(--global-link-color-hover);
     }
   }
 
@@ -57,17 +39,9 @@
   }
 }
 
-@media screen and (max-width: 768px) {
-  /* don't pin the footer on mobile devices */
-  .page__footer {
-    position: relative;
-    bottom: auto;
-  }
-}
-
 .page__footer-copyright {
   font-family: $global-font-family;
-  font-size: $type-size-7;
+  font-size: $type-size-6;
 }
 
 .page__footer-follow {

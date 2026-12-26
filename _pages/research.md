@@ -1,23 +1,24 @@
 ---
 layout: archive
 title: "Research"
+description: "I study how HVDC transmission affects power system operation and stability, how to account for energy equity in planning, and how to restore service after outages."
 permalink: /research/
 author_profile: true
 ---
 
-My research develops models and methods for power system planning, market operation, and resilience. Specifically, my research directions include:
+I develop models and methods for power system planning, electricity market operation, and grid resilience.
 
-## Operation and stability analysis for HVDC-integrated power systems
+## Operation and stability of HVDC-integrated power systems
 
-*UTK subcontract project with NLR*
+As part of a UTK subcontract with the National Laboratory of the Rockies (NLR), I study how high-voltage direct current (HVDC) transmission affects grid operation and stability.
 
-1. **Mitigation of circular flows in HVDC-integrated systems:** Developed strategies to mitigate HVDC-related circular flows under negative generator offers, system losses, and transmission congestion.
-2. **Static voltage stability:** Investigating the effect of AC-HVDC circular flows on voltage stability and investigating market-clearing formulations that account for stability requirements.
+- **Circular flows.** I developed strategies to mitigate circular power flows in systems with HVDC links under negative generator offers, transmission losses, and congestion.
+- **Static voltage stability.** I investigate how circular flows between AC and HVDC networks affect static voltage stability and how to incorporate stability requirements into market clearing.
 
 ## Equity in distribution system planning
 
-Developed DG siting and sizing models with energy affordability and vulnerability constraints; used energy burden and defined expected load shedding index to assess customer impacts, respectively.
+I developed models for siting and sizing distributed generation (DG) that account for energy affordability and vulnerability. I used energy burden to assess affordability and defined an expected load shedding index to measure vulnerability.
 
 ## Distribution system operation and outage recovery
 
-Developed a hybrid data-driven and model-based method and a structural decomposition approach for network reconfiguration; co-optimized mobile power sources and network restoration after outages.
+I developed two approaches to distribution network reconfiguration. One combines data-driven and model-based methods, and the other uses structural decomposition. For outage recovery, I jointly optimized the use of mobile power sources and the restoration of the distribution network.
